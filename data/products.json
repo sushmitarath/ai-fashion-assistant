@@ -1,0 +1,162 @@
+[
+  {
+    "name": "Pastel Embroidered Saree",
+    "description": "Soft pastel pink saree with delicate floral embroidery and pearl detailing. Perfect for daytime events and cocktail parties.",
+    "price": "$120",
+    "category": "Sarees",
+    "colors": ["Pink", "Mint Green", "Powder Blue"],
+    "material": "Pure Silk"
+  },
+  {
+    "name": "Bridal Lehenga",
+    "description": "Heavy bridal lehenga with intricate zari work and hand-embroidered motifs. Includes blouse and dupatta.",
+    "price": "$950",
+    "category": "Bridal Wear",
+    "colors": ["Red", "Maroon", "Gold"],
+    "material": "Silk with Zari Work"
+  },
+  {
+    "name": "Royal Blue Anarkali",
+    "description": "Elegant royal blue anarkali suit with silver embellishments and net dupatta. Floor-length design.",
+    "price": "$180",
+    "category": "Anarkalis",
+    "colors": ["Royal Blue", "Navy Blue", "Teal"],
+    "material": "Georgette"
+  },
+  {
+    "name": "Polki Jewelry Set",
+    "description": "Traditional polki necklace set with matching earrings. Features uncut diamonds and gold plating.",
+    "price": "$450",
+    "category": "Jewelry",
+    "colors": ["Gold"],
+    "material": "Gold-plated with Polki"
+  },
+  {
+    "name": "Pearl Chandelier Earrings",
+    "description": "Delicate chandelier earrings with freshwater pearls and kundan work. Perfect for pastel outfits.",
+    "price": "$85",
+    "category": "Jewelry",
+    "colors": ["Pearl White", "Gold"],
+    "material": "Pearl and Kundan"
+  },
+  {
+    "name": "Indo-Western Gown",
+    "description": "Contemporary indo-western gown with cape sleeves and sequin work. Modern fusion design.",
+    "price": "$220",
+    "category": "Gowns",
+    "colors": ["Black", "Wine", "Emerald Green"],
+    "material": "Crepe with Sequins"
+  },
+  {
+    "name": "Traditional Banarasi Saree",
+    "description": "Classic Banarasi silk saree with gold zari border and brocade patterns. Timeless elegance.",
+    "price": "$280",
+    "category": "Sarees",
+    "colors": ["Red", "Green", "Purple"],
+    "material": "Banarasi Silk"
+  },
+  {
+    "name": "Embellished Clutch Bag",
+    "description": "Handcrafted clutch with mirror work and beading. Comes with detachable chain strap.",
+    "price": "$65",
+    "category": "Accessories",
+    "colors": ["Gold", "Silver", "Rose Gold"],
+    "material": "Silk with Embellishments"
+  },
+  {
+    "name": "Cotton Kurta Set",
+    "description": "Comfortable cotton kurta with palazzo pants and dupatta. Perfect for casual wear and daily comfort.",
+    "price": "$75",
+    "category": "Kurta Sets",
+    "colors": ["White", "Beige", "Peach"],
+    "material": "Pure Cotton"
+  },
+  {
+    "name": "Designer Sharara Set",
+    "description": "Stunning sharara set with embroidered short kurta and flared pants. Ideal for festive occasions.",
+    "price": "$165",
+    "category": "Sharara Sets",
+    "colors": ["Mint Green", "Coral", "Lavender"],
+    "material": "Georgette with Embroidery"
+  },
+  {
+    "name": "Statement Jhumka Earrings",
+    "description": "Bold jhumka earrings with meenakari work and pearl drops. Traditional design with modern flair.",
+    "price": "$95",
+    "category": "Jewelry",
+    "colors": ["Gold", "Multicolor Enamel"],
+    "material": "Gold-plated with Meenakari"
+  },
+  {
+    "name": "Silk Dupatta",
+    "description": "Luxurious silk dupatta with golden border and tassel details. Can be paired with any outfit.",
+    "price": "$45",
+    "category": "Accessories",
+    "colors": ["Red", "Blue", "Green", "Pink"],
+    "material": "Pure Silk"
+  },
+  {
+    "name": "Velvet Lehenga Choli",
+    "description": "Rich velvet lehenga choli with sequin and thread work. Perfect for winter weddings.",
+    "price": "$380",
+    "category": "Lehengas",
+    "colors": ["Maroon", "Navy Blue", "Bottle Green"],
+    "material": "Velvet"
+  },
+  {
+    "name": "Oxidized Silver Jewelry",
+    "description": "Bohemian oxidized silver necklace set with tribal motifs. Ethnic and contemporary.",
+    "price": "$120",
+    "category": "Jewelry",
+    "colors": ["Silver"],
+    "material": "Oxidized Silver"
+  },
+  {
+    "name": "Chiffon Saree",
+    "description": "Lightweight chiffon saree with printed floral patterns. Easy to drape and carry.",
+    "price": "$90",
+    "category": "Sarees",
+    "colors": ["Multicolor Print", "Floral Prints"],
+    "material": "Chiffon"
+  },
+  {
+    "name": "Maang Tikka",
+    "description": "Elegant maang tikka with kundan and pearl work. Bridal and festive headpiece.",
+    "price": "$110",
+    "category": "Jewelry",
+    "colors": ["Gold"],
+    "material": "Kundan and Pearls"
+  },
+  {
+    "name": "Bandhani Dress",
+    "description": "Traditional bandhani tie-dye dress with mirror work. Rajasthani handcrafted design.",
+    "price": "$135",
+    "category": "Dresses",
+    "colors": ["Red", "Yellow", "Green"],
+    "material": "Cotton with Bandhani"
+  },
+  {
+    "name": "Embroidered Shawl",
+    "description": "Pashmina shawl with intricate kashmiri embroidery. Warm and elegant for evening wear.",
+    "price": "$200",
+    "category": "Accessories",
+    "colors": ["Cream", "Black", "Maroon"],
+    "material": "Pashmina Wool"
+  },
+  {
+    "name": "Festive Salwar Kameez",
+    "description": "Vibrant salwar kameez with gota patti work and matching churidar. Traditional festive attire.",
+    "price": "$140",
+    "category": "Salwar Suits",
+    "colors": ["Pink", "Orange", "Yellow"],
+    "material": "Cotton Silk"
+  },
+  {
+    "name": "Bridal Bangles Set",
+    "description": "Complete bridal bangles set with stone work and lac finishing. Set of 24 pieces.",
+    "price": "$175",
+    "category": "Jewelry",
+    "colors": ["Red and Gold", "Green and Gold"],
+    "material": "Lac and Stone Work"
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What jewelry goes with a pastel saree?",
+    "expected_products": ["Pearl Drop Earrings", "Polki Choker Necklace"],
+    "expected_keywords": ["pearl", "earrings", "necklace", "choker"],
+    "category": "jewelry_pairing"
+  },
+  {
+    "question": "Do you have bridal lehengas?",
+    "expected_products": ["Royal Bridal Lehenga"],
+    "expected_keywords": ["bridal", "lehenga", "wedding"],
+    "category": "product_search"
+  },
+  {
+    "question": "Show me something for a wedding guest",
+    "expected_products": ["Anarkali Suit Set", "Indo-Western Gown", "Velvet Lehenga"],
+    "expected_keywords": ["anarkali", "gown", "lehenga", "wedding"],
+    "category": "occasion_based"
+  },
+  {
+    "question": "What's your return policy?",
+    "expected_products": [],
+    "expected_keywords": ["return", "policy", "days", "exchange"],
+    "category": "policy"
+  },
+  {
+    "question": "Do you have blue sarees?",
+    "expected_products": ["Banarasi Silk Saree", "Chiffon Saree"],
+    "expected_keywords": ["saree", "blue"],
+    "category": "color_search"
+  },
+  {
+    "question": "What accessories pair well with an anarkali?",
+    "expected_products": ["Oxidized Silver Jhumkas", "Embroidered Clutch", "Silk Dupatta"],
+    "expected_keywords": ["jhumka", "clutch", "dupatta", "accessories"],
+    "category": "accessory_pairing"
+  },
+  {
+    "question": "I need something in velvet",
+    "expected_products": ["Velvet Lehenga"],
+    "expected_keywords": ["velvet", "lehenga"],
+    "category": "material_search"
+  },
+  {
+    "question": "Show me earrings under $50",
+    "expected_products": ["Oxidized Silver Jhumkas", "Pearl Drop Earrings"],
+    "expected_keywords": ["earring", "jhumka", "pearl"],
+    "category": "price_search"
+  },
+  {
+    "question": "What's good for a festive occasion?",
+    "expected_products": ["Banarasi Silk Saree", "Anarkali Suit Set", "Royal Bridal Lehenga"],
+    "expected_keywords": ["saree", "anarkali", "lehenga", "festive"],
+    "category": "occasion_based"
+  },
+  {
+    "question": "Do you have any silk products?",
+    "expected_products": ["Pastel Embroidered Saree", "Banarasi Silk Saree", "Silk Dupatta"],
+    "expected_keywords": ["silk", "saree", "dupatta"],
+    "category": "material_search"
+  },
+  {
+    "question": "I want a traditional look",
+    "expected_products": ["Banarasi Silk Saree", "Traditional Kurta Set", "Sharara Set"],
+    "expected_keywords": ["traditional", "saree", "kurta", "sharara"],
+    "category": "style_search"
+  },
+  {
+    "question": "What can I wear to a sangeet?",
+    "expected_products": ["Velvet Lehenga", "Indo-Western Gown", "Sharara Set"],
+    "expected_keywords": ["lehenga", "gown", "sharara", "sangeet"],
+    "category": "occasion_based"
+  },
+  {
+    "question": "Show me necklaces",
+    "expected_products": ["Polki Choker Necklace"],
+    "expected_keywords": ["necklace", "polki", "choker"],
+    "category": "product_search"
+  },
+  {
+    "question": "Do you have pashmina shawls?",
+    "expected_products": ["Pashmina Shawl"],
+    "expected_keywords": ["pashmina", "shawl"],
+    "category": "product_search"
+  },
+  {
+    "question": "I'm looking for something embroidered",
+    "expected_products": ["Pastel Embroidered Saree", "Embroidered Clutch", "Anarkali Suit Set"],
+    "expected_keywords": ["embroidered", "embroidery", "saree", "clutch"],
+    "category": "style_search"
+  }
+]
